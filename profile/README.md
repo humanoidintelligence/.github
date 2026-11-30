@@ -5,10 +5,11 @@ Hi, we are the [Humanoid Intelligence](https://humanoidintelligence.github.io) t
 
 ## Projects
 
-- **[hiRobot](https://github.com/humanoidintelligence/hiRobot)** — A unified interface layer for controlling diverse robots.
-- **[hiWBC](https://github.com/humanoidintelligence/hiWBC)** — A unified whole-body control layer for humanoid robots.
-- **[hiVLA](https://github.com/humanoidintelligence/hiVLA)** — A unified serving layer for deploying diverse VLA models.
-- **[hiApp](https://github.com/humanoidintelligence/hiApp)** — An App for hi-Series Agentic Robot Software Stacks.
+- **[hiApp](https://github.com/humanoidintelligence/hiApp)** — An App For hi-Series Agentic Robot Software Stacks.
+- **[hiVLA](https://github.com/humanoidintelligence/hiVLA)** — A Unified Serving Layer For Deploying Diverse VLA Models.
+- **[hiWBC](https://github.com/humanoidintelligence/hiWBC)** — A Unified Whole-Body Control Layer For Humanoid Robots.
+- **[hiRobot](https://github.com/humanoidintelligence/hiRobot)** — A Unified Interface Layer For Controlling Diverse Robots.
+- **[hiBench](https://github.com/humanoidintelligence/hiBench)** — A Unified Benchmark Layer For Evaluating Robot Policies.
 
 ## Contact
 
