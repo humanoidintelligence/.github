@@ -1,4 +1,4 @@
-Hi, we are the [Humanoid Intelligence](https://humanoidintelligence.github.io) team of [OpenMOSS](https://openmoss.ai) group, jointly supported by [Shanghai Innovation Institute](https://www.sii.edu.cn) and [Fudan University](https://www.fudan.edu.cn/en). We:
+Hi, we are the **[Humanoid Intelligence](https://humanoidintelligence.github.io)** team of [OpenMOSS](https://openmoss.ai) group, jointly supported by [Shanghai Innovation Institute](https://www.sii.edu.cn) and [Fudan University](https://www.fudan.edu.cn/en). We:
 
 - nurture humanoid robots toward general intelligence, and into every home,
 - develop and scale cognitive-science-inspired humanoid foundation models, agents, and supporting infra.
