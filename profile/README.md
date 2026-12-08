@@ -15,4 +15,4 @@ Hi, we are the **[Humanoid Intelligence](https://humanoidintelligence.github.io)
 
 - GitHub: [@humanoidintelligence](https://github.com/humanoidintelligence)
 - Hugging Face: [@humanoidintelligence](https://huggingface.co/humanoidintelligence)
-- Email: pengli.ds@gmail.com
+- Email: pengli.ds [at] gmail.com, xpqiu [at] fudan.edu.cn
