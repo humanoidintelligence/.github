@@ -5,12 +5,13 @@
 
 ## Projects
 
-- **[hiApp](https://github.com/humanoidintelligence/hiApp)** — An App For hi-Series Agentic Robot Software Stacks.
+- **[hiAgent](https://github.com/humanoidintelligence/hiAgent)** — An Open Framework for Robot Agents.
 - **[hiTool](https://github.com/humanoidintelligence/hiTool)** — A Unified MCP Tool Layer for Robot Agents.
 - **[hiVLA](https://github.com/humanoidintelligence/hiVLA)** — A Unified Serving Layer For Deploying Diverse VLA Models.
 - **[hiWBC](https://github.com/humanoidintelligence/hiWBC)** — A Unified Whole-Body Control Layer For Humanoid Robots.
 - **[hiRobot](https://github.com/humanoidintelligence/hiRobot)** — A Unified Interface Layer For Controlling Diverse Robots.
 - **[hiBench](https://github.com/humanoidintelligence/hiBench)** — A Unified Benchmark Layer For Evaluating Robot Policies.
+- **[hiApp](https://github.com/humanoidintelligence/hiApp)** — An App For hi-Series Agentic Robot Software Stacks.
 
 ## Contact
 
