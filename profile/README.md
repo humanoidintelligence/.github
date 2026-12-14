@@ -6,6 +6,7 @@
 ## Projects
 
 - **[hiAgent](https://github.com/humanoidintelligence/hiAgent)** — A Unified Modular Framework for Robot Agents.
+- **[hiLLM](https://github.com/humanoidintelligence/hiLLM)** — A Unified LLM Serving Layer for Robot Agents.
 - **[hiTool](https://github.com/humanoidintelligence/hiTool)** — A Unified MCP Tool Layer for Robot Agents.
 - **[hiVLA](https://github.com/humanoidintelligence/hiVLA)** — A Unified Serving Layer For Deploying Diverse VLA Models.
 - **[hiWBC](https://github.com/humanoidintelligence/hiWBC)** — A Unified Whole-Body Control Layer For Humanoid Robots.
