@@ -10,7 +10,7 @@ hiAgent is our open, modular software stack for agentic robots: each layer puts 
 robots, models, methods and benchmarks of its field behind one unified interface.
 
 <p align="center">
-  <img width="70%" alt="hiAgent overview. hiApp on top drives a robot through hiRobot. The hiAgent framework, the core (14 agents, any model backend), calls hiLLM (8 model families) for the model and reaches hiTool (12 perception and planning tools), hiVLA (10 VLA model types) and hiRobot over MCP; hiVLA's action chunks go to hiRobot. hiRobot (20+ robot bodies, hands, grippers and cameras, 15 MuJoCo sim robots) drives real robots and simulators, with hiWBC (16 whole-body controllers) as its whole-body-control layer. hiBench (20+ benchmark suites) scores agents and VLAs through a hiRobot Robot." src="assets/overview-light.png">
+  <img width="70%" alt="hiAgent overview. hiUI on top drives a robot through hiRobot. The hiAgent framework, the core (14 agents, any model backend), calls hiLLM (8 model families) for the model and reaches hiTool (12 perception and planning tools), hiVLA (10 VLA model types) and hiRobot over MCP; hiVLA's action chunks go to hiRobot. hiRobot (20+ robot bodies, hands, grippers and cameras, 15 MuJoCo sim robots) drives real robots and simulators, with hiWBC (16 whole-body controllers) as its whole-body-control layer. hiBench (20+ benchmark suites) scores agents and VLAs through a hiRobot Robot." src="assets/overview-light.png">
 </p>
 
 - **[hiAgent](https://github.com/humanoidintelligence/hiAgent)** — A Unified Modular Framework for Robot Agents.
@@ -20,7 +20,7 @@ robots, models, methods and benchmarks of its field behind one unified interface
 - **[hiWBC](https://github.com/humanoidintelligence/hiWBC)** — A Unified Whole-Body Control Layer For Humanoid Robots.
 - **[hiRobot](https://github.com/humanoidintelligence/hiRobot)** — A Unified Interface Layer For Controlling Diverse Robots.
 - **[hiBench](https://github.com/humanoidintelligence/hiBench)** — A Unified Benchmark Layer For Evaluating Robot Policies.
-- **[hiApp](https://github.com/humanoidintelligence/hiApp)** — An App For hi-Series Agentic Robot Software Stacks.
+- **[hiUI](https://github.com/humanoidintelligence/hiUI)** — An App For hi-Series Agentic Robot Software Stacks.
 
 ## Contact
 
